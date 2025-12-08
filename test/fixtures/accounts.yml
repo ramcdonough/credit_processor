@@ -1,0 +1,9 @@
+valid_account:
+  name: "John Doe"
+  credit_limit_cents: 100000
+  current_balance_cents: 0
+
+poor_account:
+  name: "Jane Doe"
+  credit_limit_cents: 1000
+  current_balance_cents: 900

@@ -1,0 +1,14 @@
+active_card:
+  account: valid_account
+  external_id: "card_123"
+  status: "active"
+
+inactive_card:
+  account: valid_account
+  external_id: "card_456"
+  status: "inactive"
+
+poor_card:
+  account: poor_account
+  external_id: "card_789"
+  status: "active"
